@@ -1,0 +1,127 @@
+:root {
+  --bg: #f7f5f0;
+  --ink: #1a1a1a;
+  --muted: #4a4a4a;
+  --line: #d8d2c8;
+  --link: #1a4f8b;
+  --card: #fffcf7;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: "Source Serif 4", "Georgia", serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+a { color: var(--link); }
+a:hover { text-decoration-thickness: 2px; }
+
+.wrap {
+  width: min(42rem, calc(100% - 2.4rem));
+  margin: 0 auto;
+  padding: 2.4rem 0 4rem;
+}
+
+header.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+.mark {
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+nav a {
+  margin-left: 0.9rem;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+nav a:hover,
+nav a[aria-current="page"] { color: var(--ink); }
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.6rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 0.35rem;
+}
+
+.role {
+  margin: 0 0 1.4rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 650;
+  margin: 2rem 0 0.7rem;
+  letter-spacing: -0.01em;
+}
+
+p { margin: 0 0 0.9rem; }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.98rem;
+}
+
+.papers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.papers li {
+  margin: 0 0 1.05rem;
+  padding-bottom: 1.05rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.papers li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.papers .title {
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--ink);
+  display: inline;
+}
+
+.papers .title:hover { color: var(--link); }
+
+.papers .meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.2rem;
+}
+
+footer {
+  margin-top: 2.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92rem;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vendor Rubric | Community Cultural Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="food.html">Vendor Rubric</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="rubric.html">Our Rubric</a>
+        <a href="recommend.html">Next Order</a>
+        <a href="distribution.html">Decide</a>
+        <a href="scorecard.html">Scorecard</a>
+        <a href="food.html">Home</a>
+        <a href="vendors-need.html">For Vendors</a>
+        <a href="dietary.html">Dietary Guide</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="inquiry.html">Inquiry</a>
+        <button class="icon-btn" type="button" onclick="toggleTheme()" aria-label="Toggle theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="badge">Seattle cultural community · ~10–11 events / year</p>
+      <h1>How we choose food partners</h1>
+      <p class="lede">Show this rubric to the food committee first. Then use the decision screen to place vendors without over-concentrating opportunity.</p>
+      <div class="pillars" aria-label="Four decision pillars">
+        <div class="pillar"><strong>Menu variety</strong><span>Occasion-true dishes, veg and non-veg, kids when needed</span></div>
+        <div class="pillar"><strong>Vendor rotation</strong><span>Fair annual opportunity across trusted partners</span></div>
+        <div class="pillar"><strong>Pricing</strong><span>Transparent per-head or tray costs within our bands</span></div>
+        <div class="pillar"><strong>Event scale</strong><span>Right number of vendors for 40 guests or 700</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="recommend.html">Next order advisor</a>
+        <a class="btn secondary" href="distribution.html">Distribution board</a>
+        <a class="btn secondary" href="rubric.html">Full weighted scorecard</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Rubric at a glance</h2>
+      <p class="intro">Gates first, then weighted scores. Open questions stay parked for a later review; they do not change tonight’s process.</p>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Must-have gates</h3>
+          <div id="homeGates"></div>
+        </div>
+        <div class="panel">
+          <h3>Weights (sum 100)</h3>
+          <div id="homeWeights"></div>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="distribution.html">Continue to vendor placement</a>
+      </div>
+    </section>
+
+    <section class="section grid-2">
+      <div class="panel">
+        <h2>Who we are</h2>
+        <p>We are a volunteer food team supporting a Seattle-area cultural community calendar: festival weekends, artist nights, hike days, and smaller volunteer meals. Needs include vegetarian and non-vegetarian lines, festival trays, snacks, sweets, and reliable timing at rented venues.</p>
+        <p class="muted small">Uttoron food committee · Seattle. Vendor and event names are shown in full for internal decision use.</p>
+      </div>
+      <div class="panel">
+        <h3>2026 calendar (from chat)</h3>
+        <ul>
+          <li>Uttoron Day (Jun 20)</li>
+          <li>Hike Day</li>
+          <li>Magnison venue visit (Aug 25)</li>
+          <li>Agomoni</li>
+          <li>Anjan Dutta / Bhoomi</li>
+          <li>Sharodotsav / Durga Puja</li>
+          <li>Kali Puja / Uttoron Deepaboli</li>
+        </ul>
+        <p class="small muted">Partners: Mayuri, Chandrima, Joy, Sujoy/Nola (same), Cafe Bollywood, Kha-Bar/Chitralekha (same), Stab Kabab, Marinade, Saneyee, Moumita Biswas; India Belly quoted only.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Derived from anonymized 2026 food-team chat analysis. Raw chats are not published. Claims cite thread IDs in the internal report. Personal site: <a href="/">Dr. Parag Paul</a>.</p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <script>
+    (async function () {
+      const data = await loadJSON("data/rubric.json");
+      document.getElementById("homeGates").innerHTML = data.mustHaveGates.map(g =>
+        `<div class="gate"><span class="badge">Gate</span><div>${g.label}</div></div>`
+      ).join("");
+      const max = Math.max(...data.criteria.map(c => c.weight));
+      document.getElementById("homeWeights").innerHTML = data.criteria.map(c =>
+        `<div class="bar-row"><span>${c.label}</span><div class="bar-track"><div class="bar-fill" data-w="${(c.weight/max)*100}"></div></div><strong>${c.weight}</strong></div>`
+      ).join("");
+      requestAnimationFrame(() => {
+        document.querySelectorAll("#homeWeights .bar-fill").forEach(el => { el.style.width = el.dataset.w + "%"; });
+      });
+    })();
+  </script>
+</body>
+</html>

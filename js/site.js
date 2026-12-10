@@ -12,10 +12,10 @@
     localStorage.setItem("theme", next);
   };
 
-  const path = location.pathname.split("/").pop() || "index.html";
+  const path = location.pathname.split("/").pop() || "food.html";
   document.querySelectorAll(".nav-links a").forEach((a) => {
     const href = a.getAttribute("href");
-    if (href === path || (path === "" && href === "index.html")) {
+    if (href === path || (path === "" && href === "food.html")) {
       a.setAttribute("aria-current", "page");
     }
   });
