@@ -1,12 +1,12 @@
 {
   "title": "UttoronFlix",
-  "generatedAt": "2026-12-14T01:05:34.066Z",
+  "generatedAt": "2026-12-15T03:22:51.055Z",
   "baseURL": "https://new.uttoron.org",
-  "runStatus": "failed",
+  "runStatus": "passed",
   "totals": {
-    "passed": 49,
-    "failed": 3,
-    "skipped": 1,
+    "passed": 127,
+    "failed": 0,
+    "skipped": 4,
     "flaky": 0
   },
   "rows": [
@@ -15,59 +15,98 @@
       "title": "Account (visitor)",
       "items": [
         {
-          "id": "user-scenarios-spec-ts-account-visitor-cart-redirects-to-shopping-area-c-0",
+          "id": "account-visitor-cart-redirects-to-shopping-area-chromium-0",
           "title": "/cart redirects to shopping area",
           "suite": "Account (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 1780,
-          "poster": "posters/user-scenarios-spec-ts-account-visitor-cart-redirects-to-shopping-area-c-0.png",
-          "video": "videos/user-scenarios-spec-ts-account-visitor-cart-redirects-to-shopping-area-c-0.webm"
+          "durationMs": 3100,
+          "poster": "posters/account-visitor-cart-redirects-to-shopping-area-chromium-0.png",
+          "video": "videos/account-visitor-cart-redirects-to-shopping-area-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-account-visitor-signup-redirects-to-create-accoun-0",
+          "id": "account-visitor-signup-redirects-to-create-account-chromium-0",
           "title": "/signup redirects to create-account",
           "suite": "Account (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4381,
-          "poster": "posters/user-scenarios-spec-ts-account-visitor-signup-redirects-to-create-accoun-0.png",
-          "video": "videos/user-scenarios-spec-ts-account-visitor-signup-redirects-to-create-accoun-0.webm"
+          "durationMs": 6331,
+          "poster": "posters/account-visitor-signup-redirects-to-create-account-chromium-0.png",
+          "video": "videos/account-visitor-signup-redirects-to-create-account-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-account-visitor-create-account-form-has-name-emai-0",
+          "id": "account-visitor-create-account-form-has-name-email-password-fields-chrom-0",
           "title": "create-account form has name, email, password fields",
           "suite": "Account (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4193,
-          "poster": "posters/user-scenarios-spec-ts-account-visitor-create-account-form-has-name-emai-0.png",
-          "video": "videos/user-scenarios-spec-ts-account-visitor-create-account-form-has-name-emai-0.webm"
+          "durationMs": 6505,
+          "poster": "posters/account-visitor-create-account-form-has-name-email-password-fields-chrom-0.png",
+          "video": "videos/account-visitor-create-account-form-has-name-email-password-fields-chrom-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-account-visitor-forgot-password-and-reset-passwor-0",
+          "id": "account-visitor-forgot-password-and-reset-password-show-email-form-chrom-0",
           "title": "forgot-password and reset-password show email form",
           "suite": "Account (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2874,
-          "poster": "posters/user-scenarios-spec-ts-account-visitor-forgot-password-and-reset-passwor-0.png",
-          "video": "videos/user-scenarios-spec-ts-account-visitor-forgot-password-and-reset-passwor-0.webm"
+          "durationMs": 4774,
+          "poster": "posters/account-visitor-forgot-password-and-reset-password-show-email-form-chrom-0.png",
+          "video": "videos/account-visitor-forgot-password-and-reset-password-show-email-form-chrom-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-account-visitor-shopping-cart-asks-visitors-to-si-0",
+          "id": "account-visitor-shopping-cart-asks-visitors-to-sign-in-chromium-0",
           "title": "shopping cart asks visitors to sign in",
           "suite": "Account (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2774,
-          "poster": "posters/user-scenarios-spec-ts-account-visitor-shopping-cart-asks-visitors-to-si-0.png",
-          "video": "videos/user-scenarios-spec-ts-account-visitor-shopping-cart-asks-visitors-to-si-0.webm"
+          "durationMs": 4871,
+          "poster": "posters/account-visitor-shopping-cart-asks-visitors-to-sign-in-chromium-0.png",
+          "video": "videos/account-visitor-shopping-cart-asks-visitors-to-sign-in-chromium-0.webm"
+        }
+      ]
+    },
+    {
+      "id": "account-ux-without-completing-signup",
+      "title": "Account UX without completing signup",
+      "items": [
+        {
+          "id": "account-ux-without-completing-signup-create-account-validation-shows-whe-0",
+          "title": "create-account validation shows when submitted empty",
+          "suite": "Account UX without completing signup",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5870,
+          "poster": "posters/account-ux-without-completing-signup-create-account-validation-shows-whe-0.png",
+          "video": "videos/account-ux-without-completing-signup-create-account-validation-shows-whe-0.webm"
+        },
+        {
+          "id": "account-ux-without-completing-signup-login-form-stays-on-login-when-subm-0",
+          "title": "login form stays on login when submitted empty",
+          "suite": "Account UX without completing signup",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3626,
+          "poster": "posters/account-ux-without-completing-signup-login-form-stays-on-login-when-subm-0.png",
+          "video": "videos/account-ux-without-completing-signup-login-form-stays-on-login-when-subm-0.webm"
+        },
+        {
+          "id": "account-ux-without-completing-signup-reset-password-stays-on-form-for-em-0",
+          "title": "reset password stays on form for empty email",
+          "suite": "Account UX without completing signup",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3522,
+          "poster": "posters/account-ux-without-completing-signup-reset-password-stays-on-form-for-em-0.png",
+          "video": "videos/account-ux-without-completing-signup-reset-password-stays-on-form-for-em-0.webm"
         }
       ]
     },
@@ -76,49 +115,48 @@
       "title": "Account, cart, checkout",
       "items": [
         {
-          "id": "auth-and-cart-spec-ts-account-cart-checkout-cart-page-is-reachable-as-a--0",
+          "id": "account-cart-checkout-cart-page-is-reachable-as-a-visitor-chromium-0",
           "title": "cart page is reachable as a visitor",
           "suite": "Account, cart, checkout",
           "file": "auth-and-cart.spec.ts",
           "project": "chromium",
-          "status": "failed",
-          "durationMs": 23983,
-          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed",
-          "poster": "posters/auth-and-cart-spec-ts-account-cart-checkout-cart-page-is-reachable-as-a--0.png",
-          "video": "videos/auth-and-cart-spec-ts-account-cart-checkout-cart-page-is-reachable-as-a--0.webm"
+          "status": "passed",
+          "durationMs": 5237,
+          "poster": "posters/account-cart-checkout-cart-page-is-reachable-as-a-visitor-chromium-0.png",
+          "video": "videos/account-cart-checkout-cart-page-is-reachable-as-a-visitor-chromium-0.webm"
         },
         {
-          "id": "auth-and-cart-spec-ts-account-cart-checkout-login-page-shows-a-sign-in-f-0",
+          "id": "account-cart-checkout-login-page-shows-a-sign-in-form-chromium-0",
           "title": "login page shows a sign-in form",
           "suite": "Account, cart, checkout",
           "file": "auth-and-cart.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3567,
-          "poster": "posters/auth-and-cart-spec-ts-account-cart-checkout-login-page-shows-a-sign-in-f-0.png",
-          "video": "videos/auth-and-cart-spec-ts-account-cart-checkout-login-page-shows-a-sign-in-f-0.webm"
+          "durationMs": 6233,
+          "poster": "posters/account-cart-checkout-login-page-shows-a-sign-in-form-chromium-0.png",
+          "video": "videos/account-cart-checkout-login-page-shows-a-sign-in-form-chromium-0.webm"
         },
         {
-          "id": "auth-and-cart-spec-ts-account-cart-checkout-register-sign-up-page-is-rea-0",
+          "id": "account-cart-checkout-register-sign-up-page-is-reachable-chromium-0",
           "title": "register / sign-up page is reachable",
           "suite": "Account, cart, checkout",
           "file": "auth-and-cart.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5168,
-          "poster": "posters/auth-and-cart-spec-ts-account-cart-checkout-register-sign-up-page-is-rea-0.png",
-          "video": "videos/auth-and-cart-spec-ts-account-cart-checkout-register-sign-up-page-is-rea-0.webm"
+          "durationMs": 6128,
+          "poster": "posters/account-cart-checkout-register-sign-up-page-is-reachable-chromium-0.png",
+          "video": "videos/account-cart-checkout-register-sign-up-page-is-reachable-chromium-0.webm"
         },
         {
-          "id": "auth-and-cart-spec-ts-account-cart-checkout-visitor-can-open-poush-parbo-0",
+          "id": "account-cart-checkout-visitor-can-open-poush-parbon-from-home-chromium-0",
           "title": "visitor can open Poush Parbon from home",
           "suite": "Account, cart, checkout",
           "file": "auth-and-cart.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2993,
-          "poster": "posters/auth-and-cart-spec-ts-account-cart-checkout-visitor-can-open-poush-parbo-0.png",
-          "video": "videos/auth-and-cart-spec-ts-account-cart-checkout-visitor-can-open-poush-parbo-0.webm"
+          "durationMs": 5748,
+          "poster": "posters/account-cart-checkout-visitor-can-open-poush-parbon-from-home-chromium-0.png",
+          "video": "videos/account-cart-checkout-visitor-can-open-poush-parbon-from-home-chromium-0.webm"
         }
       ]
     },
@@ -127,7 +165,7 @@
       "title": "Admin (needs credentials)",
       "items": [
         {
-          "id": "auth-and-cart-spec-ts-admin-needs-credentials-admin-can-sign-in-chromium-0",
+          "id": "admin-needs-credentials-admin-can-sign-in-chromium-0",
           "title": "admin can sign in",
           "suite": "Admin (needs credentials)",
           "file": "auth-and-cart.spec.ts",
@@ -138,173 +176,587 @@
       ]
     },
     {
+      "id": "content-pages-no-payments",
+      "title": "Content pages (no payments)",
+      "items": [
+        {
+          "id": "content-pages-no-payments-loads-amendments-chromium-0",
+          "title": "loads /amendments",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2176,
+          "poster": "posters/content-pages-no-payments-loads-amendments-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-amendments-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-bangla-school-chromium-0",
+          "title": "loads /bangla-school",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2440,
+          "poster": "posters/content-pages-no-payments-loads-bangla-school-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-bangla-school-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-cultural-program-policy-chromium-0",
+          "title": "loads /cultural-program-policy",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2750,
+          "poster": "posters/content-pages-no-payments-loads-cultural-program-policy-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-cultural-program-policy-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-events-faq-chromium-0",
+          "title": "loads /events-faq",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 1808,
+          "poster": "posters/content-pages-no-payments-loads-events-faq-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-events-faq-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-membership-agreement-chromium-0",
+          "title": "loads /membership-agreement",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2273,
+          "poster": "posters/content-pages-no-payments-loads-membership-agreement-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-membership-agreement-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-membership-benefits-chromium-0",
+          "title": "loads /membership-benefits",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 1579,
+          "poster": "posters/content-pages-no-payments-loads-membership-benefits-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-membership-benefits-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-membership-faq-chromium-0",
+          "title": "loads /membership-faq",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2267,
+          "poster": "posters/content-pages-no-payments-loads-membership-faq-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-membership-faq-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-organization-chromium-0",
+          "title": "loads /organization",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3027,
+          "poster": "posters/content-pages-no-payments-loads-organization-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-organization-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-publications-chromium-0",
+          "title": "loads /publications",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3276,
+          "poster": "posters/content-pages-no-payments-loads-publications-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-publications-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-uttoron-charter-chromium-0",
+          "title": "loads /uttoron-charter",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2338,
+          "poster": "posters/content-pages-no-payments-loads-uttoron-charter-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-uttoron-charter-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-you-event-calendar-chromium-0",
+          "title": "loads /you-event-calendar",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2094,
+          "poster": "posters/content-pages-no-payments-loads-you-event-calendar-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-you-event-calendar-chromium-0.webm"
+        },
+        {
+          "id": "content-pages-no-payments-loads-you-faq-chromium-0",
+          "title": "loads /you-faq",
+          "suite": "Content pages (no payments)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2079,
+          "poster": "posters/content-pages-no-payments-loads-you-faq-chromium-0.png",
+          "video": "videos/content-pages-no-payments-loads-you-faq-chromium-0.webm"
+        }
+      ]
+    },
+    {
       "id": "crash-watch",
       "title": "Crash watch",
       "items": [
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-chromium-0",
+          "id": "crash-watch-no-js-crash-on-chromium-0",
           "title": "no JS crash on /",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4538,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-chromium-0.webm"
+          "durationMs": 6560,
+          "poster": "posters/crash-watch-no-js-crash-on-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-cart-chromium-0",
+          "id": "crash-watch-no-js-crash-on-amendments-chromium-0",
+          "title": "no JS crash on /amendments",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3973,
+          "poster": "posters/crash-watch-no-js-crash-on-amendments-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-amendments-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-bangla-school-chromium-0",
+          "title": "no JS crash on /bangla-school",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5396,
+          "poster": "posters/crash-watch-no-js-crash-on-bangla-school-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-bangla-school-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-cart-chromium-0",
           "title": "no JS crash on /cart",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3767,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-cart-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-cart-chromium-0.webm"
+          "durationMs": 4832,
+          "poster": "posters/crash-watch-no-js-crash-on-cart-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-cart-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-committee-chromium-0",
+          "id": "crash-watch-no-js-crash-on-committee-chromium-0",
           "title": "no JS crash on /committee",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4209,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-committee-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-committee-chromium-0.webm"
+          "durationMs": 4648,
+          "poster": "posters/crash-watch-no-js-crash-on-committee-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-committee-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-contact-chromium-0",
+          "id": "crash-watch-no-js-crash-on-constitution-chromium-0",
+          "title": "no JS crash on /constitution",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3404,
+          "poster": "posters/crash-watch-no-js-crash-on-constitution-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-constitution-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-contact-chromium-0",
           "title": "no JS crash on /contact",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3895,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-contact-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-contact-chromium-0.webm"
+          "durationMs": 5062,
+          "poster": "posters/crash-watch-no-js-crash-on-contact-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-contact-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-createaccount-chromium-0",
+          "id": "crash-watch-no-js-crash-on-createaccount-chromium-0",
           "title": "no JS crash on /createAccount",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5419,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-createaccount-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-createaccount-chromium-0.webm"
+          "durationMs": 3910,
+          "poster": "posters/crash-watch-no-js-crash-on-createaccount-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-createaccount-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-donate-chromium-0",
+          "id": "crash-watch-no-js-crash-on-cultural-program-policy-chromium-0",
+          "title": "no JS crash on /cultural-program-policy",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3957,
+          "poster": "posters/crash-watch-no-js-crash-on-cultural-program-policy-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-cultural-program-policy-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-donate-chromium-0",
           "title": "no JS crash on /donate",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4039,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-donate-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-donate-chromium-0.webm"
+          "durationMs": 4914,
+          "poster": "posters/crash-watch-no-js-crash-on-donate-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-donate-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-events-chromium-0",
+          "id": "crash-watch-no-js-crash-on-events-chromium-0",
           "title": "no JS crash on /events",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4654,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-events-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-events-chromium-0.webm"
+          "durationMs": 7266,
+          "poster": "posters/crash-watch-no-js-crash-on-events-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-events-poush-parbon-2027-chr-0",
+          "id": "crash-watch-no-js-crash-on-events-faq-chromium-0",
+          "title": "no JS crash on /events-faq",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3968,
+          "poster": "posters/crash-watch-no-js-crash-on-events-faq-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-faq-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-events-poush-parbon-2027-chromium-0",
           "title": "no JS crash on /events/poush-parbon-2027",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5673,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-events-poush-parbon-2027-chr-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-events-poush-parbon-2027-chr-0.webm"
+          "durationMs": 5963,
+          "poster": "posters/crash-watch-no-js-crash-on-events-poush-parbon-2027-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-poush-parbon-2027-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-faq-chromium-0",
+          "id": "crash-watch-no-js-crash-on-events-poush-parbon-2027-register-chromium-0",
+          "title": "no JS crash on /events/poush-parbon-2027/register",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 6662,
+          "poster": "posters/crash-watch-no-js-crash-on-events-poush-parbon-2027-register-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-poush-parbon-2027-register-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-events-saraswati-puja-2027-chromium-0",
+          "title": "no JS crash on /events/saraswati-puja-2027",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5746,
+          "poster": "posters/crash-watch-no-js-crash-on-events-saraswati-puja-2027-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-saraswati-puja-2027-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-events-year-end-2026-chromium-0",
+          "title": "no JS crash on /events/year-end-2026",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5526,
+          "poster": "posters/crash-watch-no-js-crash-on-events-year-end-2026-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-events-year-end-2026-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-faq-chromium-0",
           "title": "no JS crash on /faq",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4308,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-faq-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-faq-chromium-0.webm"
+          "durationMs": 4292,
+          "poster": "posters/crash-watch-no-js-crash-on-faq-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-faq-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-gallery-chromium-0",
+          "id": "crash-watch-no-js-crash-on-forgot-chromium-0",
+          "title": "no JS crash on /forgot",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4144,
+          "poster": "posters/crash-watch-no-js-crash-on-forgot-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-forgot-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-gallery-chromium-0",
           "title": "no JS crash on /gallery",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4291,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-gallery-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-gallery-chromium-0.webm"
+          "durationMs": 5221,
+          "poster": "posters/crash-watch-no-js-crash-on-gallery-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-gallery-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-login-chromium-0",
+          "id": "crash-watch-no-js-crash-on-login-chromium-0",
           "title": "no JS crash on /login",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4069,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-login-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-login-chromium-0.webm"
+          "durationMs": 4154,
+          "poster": "posters/crash-watch-no-js-crash-on-login-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-login-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-membership-chromium-0",
+          "id": "crash-watch-no-js-crash-on-membership-chromium-0",
           "title": "no JS crash on /membership",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5157,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-membership-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-membership-chromium-0.webm"
+          "durationMs": 5226,
+          "poster": "posters/crash-watch-no-js-crash-on-membership-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-membership-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-privacy-chromium-0",
+          "id": "crash-watch-no-js-crash-on-membership-agreement-chromium-0",
+          "title": "no JS crash on /membership-agreement",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3663,
+          "poster": "posters/crash-watch-no-js-crash-on-membership-agreement-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-membership-agreement-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-membership-benefits-chromium-0",
+          "title": "no JS crash on /membership-benefits",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5005,
+          "poster": "posters/crash-watch-no-js-crash-on-membership-benefits-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-membership-benefits-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-membership-faq-chromium-0",
+          "title": "no JS crash on /membership-faq",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3687,
+          "poster": "posters/crash-watch-no-js-crash-on-membership-faq-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-membership-faq-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-organization-chromium-0",
+          "title": "no JS crash on /organization",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3895,
+          "poster": "posters/crash-watch-no-js-crash-on-organization-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-organization-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-privacy-chromium-0",
           "title": "no JS crash on /privacy",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4485,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-privacy-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-privacy-chromium-0.webm"
+          "durationMs": 3642,
+          "poster": "posters/crash-watch-no-js-crash-on-privacy-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-privacy-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-sponsors-chromium-0",
+          "id": "crash-watch-no-js-crash-on-publications-chromium-0",
+          "title": "no JS crash on /publications",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4699,
+          "poster": "posters/crash-watch-no-js-crash-on-publications-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-publications-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-shoppingarea-chromium-0",
+          "title": "no JS crash on /shoppingArea",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4085,
+          "poster": "posters/crash-watch-no-js-crash-on-shoppingarea-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-shoppingarea-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-signup-chromium-0",
+          "title": "no JS crash on /signup",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4162,
+          "poster": "posters/crash-watch-no-js-crash-on-signup-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-signup-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-sponsors-chromium-0",
           "title": "no JS crash on /sponsors",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4542,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-sponsors-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-sponsors-chromium-0.webm"
+          "durationMs": 4405,
+          "poster": "posters/crash-watch-no-js-crash-on-sponsors-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-sponsors-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-crash-watch-no-js-crash-on-you-chromium-0",
+          "id": "crash-watch-no-js-crash-on-uttoron-charter-chromium-0",
+          "title": "no JS crash on /uttoron-charter",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3430,
+          "poster": "posters/crash-watch-no-js-crash-on-uttoron-charter-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-uttoron-charter-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-you-chromium-0",
           "title": "no JS crash on /you",
           "suite": "Crash watch",
           "file": "failures.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 6453,
-          "poster": "posters/failures-spec-ts-crash-watch-no-js-crash-on-you-chromium-0.png",
-          "video": "videos/failures-spec-ts-crash-watch-no-js-crash-on-you-chromium-0.webm"
+          "durationMs": 8222,
+          "poster": "posters/crash-watch-no-js-crash-on-you-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-you-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-you-event-calendar-chromium-0",
+          "title": "no JS crash on /you-event-calendar",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4574,
+          "poster": "posters/crash-watch-no-js-crash-on-you-event-calendar-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-you-event-calendar-chromium-0.webm"
+        },
+        {
+          "id": "crash-watch-no-js-crash-on-you-faq-chromium-0",
+          "title": "no JS crash on /you-faq",
+          "suite": "Crash watch",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3916,
+          "poster": "posters/crash-watch-no-js-crash-on-you-faq-chromium-0.png",
+          "video": "videos/crash-watch-no-js-crash-on-you-faq-chromium-0.webm"
+        }
+      ]
+    },
+    {
+      "id": "donate-page-content-only-no-payment",
+      "title": "Donate page (content only, no payment)",
+      "items": [
+        {
+          "id": "donate-page-content-only-no-payment-donate-page-explains-tax-deductible--0",
+          "title": "donate page explains tax-deductible support",
+          "suite": "Donate page (content only, no payment)",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 1412,
+          "poster": "posters/donate-page-content-only-no-payment-donate-page-explains-tax-deductible--0.png",
+          "video": "videos/donate-page-content-only-no-payment-donate-page-explains-tax-deductible--0.webm"
+        }
+      ]
+    },
+    {
+      "id": "event-details-browse-only",
+      "title": "Event details (browse only)",
+      "items": [
+        {
+          "id": "event-details-browse-only-events-calendar-opens-year-end-from-listing-ch-0",
+          "title": "events calendar opens Year End from listing",
+          "suite": "Event details (browse only)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5646,
+          "poster": "posters/event-details-browse-only-events-calendar-opens-year-end-from-listing-ch-0.png",
+          "video": "videos/event-details-browse-only-events-calendar-opens-year-end-from-listing-ch-0.webm"
+        },
+        {
+          "id": "event-details-browse-only-home-carousel-links-reach-year-end-and-saraswa-0",
+          "title": "home carousel links reach Year End and Saraswati",
+          "suite": "Event details (browse only)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 7452,
+          "poster": "posters/event-details-browse-only-home-carousel-links-reach-year-end-and-saraswa-0.png",
+          "video": "videos/event-details-browse-only-home-carousel-links-reach-year-end-and-saraswa-0.webm"
+        },
+        {
+          "id": "event-details-browse-only-saraswati-puja-2027-page-shows-festival-detail-0",
+          "title": "Saraswati Puja 2027 page shows festival details",
+          "suite": "Event details (browse only)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4665,
+          "poster": "posters/event-details-browse-only-saraswati-puja-2027-page-shows-festival-detail-0.png",
+          "video": "videos/event-details-browse-only-saraswati-puja-2027-page-shows-festival-detail-0.webm"
+        },
+        {
+          "id": "event-details-browse-only-year-end-celebration-2026-page-loads-chromium-0",
+          "title": "Year End Celebration 2026 page loads",
+          "suite": "Event details (browse only)",
+          "file": "content-pages.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2505,
+          "poster": "posters/event-details-browse-only-year-end-celebration-2026-page-loads-chromium-0.png",
+          "video": "videos/event-details-browse-only-year-end-celebration-2026-page-loads-chromium-0.webm"
         }
       ]
     },
@@ -313,48 +765,48 @@
       "title": "Events (visitor)",
       "items": [
         {
-          "id": "user-scenarios-spec-ts-events-visitor-events-calendar-shows-2027-months--0",
+          "id": "events-visitor-events-calendar-shows-2027-months-and-subscribe-control-c-0",
           "title": "events calendar shows 2027 months and subscribe control",
           "suite": "Events (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2902,
-          "poster": "posters/user-scenarios-spec-ts-events-visitor-events-calendar-shows-2027-months--0.png",
-          "video": "videos/user-scenarios-spec-ts-events-visitor-events-calendar-shows-2027-months--0.webm"
+          "durationMs": 3108,
+          "poster": "posters/events-visitor-events-calendar-shows-2027-months-and-subscribe-control-c-0.png",
+          "video": "videos/events-visitor-events-calendar-shows-2027-months-and-subscribe-control-c-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-events-visitor-poush-parbon-event-page-shows-date-0",
+          "id": "events-visitor-poush-parbon-event-page-shows-date-free-for-members-regis-0",
           "title": "Poush Parbon event page shows date, free-for-members, registration",
           "suite": "Events (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2484,
-          "poster": "posters/user-scenarios-spec-ts-events-visitor-poush-parbon-event-page-shows-date-0.png",
-          "video": "videos/user-scenarios-spec-ts-events-visitor-poush-parbon-event-page-shows-date-0.webm"
+          "durationMs": 3117,
+          "poster": "posters/events-visitor-poush-parbon-event-page-shows-date-free-for-members-regis-0.png",
+          "video": "videos/events-visitor-poush-parbon-event-page-shows-date-free-for-members-regis-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-events-visitor-poush-parbon-register-route-explai-0",
+          "id": "events-visitor-poush-parbon-register-route-explains-sale-status-chromium-0",
           "title": "Poush Parbon register route explains sale status",
           "suite": "Events (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3832,
-          "poster": "posters/user-scenarios-spec-ts-events-visitor-poush-parbon-register-route-explai-0.png",
-          "video": "videos/user-scenarios-spec-ts-events-visitor-poush-parbon-register-route-explai-0.webm"
+          "durationMs": 3951,
+          "poster": "posters/events-visitor-poush-parbon-register-route-explains-sale-status-chromium-0.png",
+          "video": "videos/events-visitor-poush-parbon-register-route-explains-sale-status-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-events-visitor-visitor-can-open-saraswati-puja-fr-0",
+          "id": "events-visitor-visitor-can-open-saraswati-puja-from-the-calendar-chromiu-0",
           "title": "visitor can open Saraswati Puja from the calendar",
           "suite": "Events (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2749,
-          "poster": "posters/user-scenarios-spec-ts-events-visitor-visitor-can-open-saraswati-puja-fr-0.png",
-          "video": "videos/user-scenarios-spec-ts-events-visitor-visitor-can-open-saraswati-puja-fr-0.webm"
+          "durationMs": 3380,
+          "poster": "posters/events-visitor-visitor-can-open-saraswati-puja-from-the-calendar-chromiu-0.png",
+          "video": "videos/events-visitor-visitor-can-open-saraswati-puja-from-the-calendar-chromiu-0.webm"
         }
       ]
     },
@@ -363,67 +815,506 @@
       "title": "Membership (visitor)",
       "items": [
         {
-          "id": "user-scenarios-spec-ts-membership-visitor-membership-cta-invites-joining-0",
+          "id": "membership-visitor-membership-cta-invites-joining-for-2027-chromium-0",
           "title": "membership CTA invites joining for 2027",
           "suite": "Membership (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5983,
-          "poster": "posters/user-scenarios-spec-ts-membership-visitor-membership-cta-invites-joining-0.png",
-          "video": "videos/user-scenarios-spec-ts-membership-visitor-membership-cta-invites-joining-0.webm"
+          "durationMs": 9767,
+          "poster": "posters/membership-visitor-membership-cta-invites-joining-for-2027-chromium-0.png",
+          "video": "videos/membership-visitor-membership-cta-invites-joining-for-2027-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-membership-visitor-membership-page-explains-2027--0",
+          "id": "membership-visitor-membership-page-explains-2027-dues-and-benefits-chrom-0",
           "title": "membership page explains 2027 dues and benefits",
           "suite": "Membership (visitor)",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2713,
-          "poster": "posters/user-scenarios-spec-ts-membership-visitor-membership-page-explains-2027--0.png",
-          "video": "videos/user-scenarios-spec-ts-membership-visitor-membership-page-explains-2027--0.webm"
+          "durationMs": 3066,
+          "poster": "posters/membership-visitor-membership-page-explains-2027-dues-and-benefits-chrom-0.png",
+          "video": "videos/membership-visitor-membership-page-explains-2027-dues-and-benefits-chrom-0.webm"
         }
       ]
     },
     {
-      "id": "p0-flows-that-are-still-incomplete",
-      "title": "P0 flows that are still incomplete",
+      "id": "membership-browse-no-purchase",
+      "title": "Membership browse (no purchase)",
       "items": [
         {
-          "id": "failures-spec-ts-p0-flows-that-are-still-incomplete-checkout-is-availabl-0",
-          "title": "checkout is available from the cart",
-          "suite": "P0 flows that are still incomplete",
-          "file": "failures.spec.ts",
-          "project": "chromium",
-          "status": "failed",
-          "durationMs": 17597,
-          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed",
-          "poster": "posters/failures-spec-ts-p0-flows-that-are-still-incomplete-checkout-is-availabl-0.png",
-          "video": "videos/failures-spec-ts-p0-flows-that-are-still-incomplete-checkout-is-availabl-0.webm"
-        },
-        {
-          "id": "failures-spec-ts-p0-flows-that-are-still-incomplete-donate-offers-paypal-0",
-          "title": "donate offers PayPal or a payment control",
-          "suite": "P0 flows that are still incomplete",
-          "file": "failures.spec.ts",
+          "id": "membership-browse-no-purchase-visitor-can-open-membership-from-banner-wi-0",
+          "title": "visitor can open membership from banner without paying",
+          "suite": "Membership browse (no purchase)",
+          "file": "content-pages.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2040,
-          "poster": "posters/failures-spec-ts-p0-flows-that-are-still-incomplete-donate-offers-paypal-0.png",
-          "video": "videos/failures-spec-ts-p0-flows-that-are-still-incomplete-donate-offers-paypal-0.webm"
+          "durationMs": 5802,
+          "poster": "posters/membership-browse-no-purchase-visitor-can-open-membership-from-banner-wi-0.png",
+          "video": "videos/membership-browse-no-purchase-visitor-can-open-membership-from-banner-wi-0.webm"
+        }
+      ]
+    },
+    {
+      "id": "mobile-shell",
+      "title": "Mobile shell",
+      "items": [
+        {
+          "id": "mobile-shell-cart-sign-in-prompt-visible-on-phone-chromium-0",
+          "title": "cart sign-in prompt visible on phone",
+          "suite": "Mobile shell",
+          "file": "mobile-shell.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3036,
+          "poster": "posters/mobile-shell-cart-sign-in-prompt-visible-on-phone-chromium-0.png",
+          "video": "videos/mobile-shell-cart-sign-in-prompt-visible-on-phone-chromium-0.webm"
         },
         {
-          "id": "failures-spec-ts-p0-flows-that-are-still-incomplete-visitor-can-add-pous-0",
-          "title": "visitor can add Poush Parbon to cart",
-          "suite": "P0 flows that are still incomplete",
+          "id": "mobile-shell-home-brand-and-membership-banner-fit-the-viewport-chromium-0",
+          "title": "home brand and membership banner fit the viewport",
+          "suite": "Mobile shell",
+          "file": "mobile-shell.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2217,
+          "poster": "posters/mobile-shell-home-brand-and-membership-banner-fit-the-viewport-chromium-0.png",
+          "video": "videos/mobile-shell-home-brand-and-membership-banner-fit-the-viewport-chromium-0.webm"
+        },
+        {
+          "id": "mobile-shell-membership-dues-readable-on-small-screens-chromium-0",
+          "title": "membership dues readable on small screens",
+          "suite": "Mobile shell",
+          "file": "mobile-shell.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3640,
+          "poster": "posters/mobile-shell-membership-dues-readable-on-small-screens-chromium-0.png",
+          "video": "videos/mobile-shell-membership-dues-readable-on-small-screens-chromium-0.webm"
+        },
+        {
+          "id": "mobile-shell-register-and-login-links-remain-tappable-chromium-0",
+          "title": "Register and Login links remain tappable",
+          "suite": "Mobile shell",
+          "file": "mobile-shell.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4963,
+          "poster": "posters/mobile-shell-register-and-login-links-remain-tappable-chromium-0.png",
+          "video": "videos/mobile-shell-register-and-login-links-remain-tappable-chromium-0.webm"
+        }
+      ]
+    },
+    {
+      "id": "p0-flows-that-need-payments-skipped",
+      "title": "P0 flows that need payments (skipped)",
+      "items": [
+        {
+          "id": "p0-flows-that-need-payments-skipped-checkout-is-available-from-the-cart--0",
+          "title": "checkout is available from the cart",
+          "suite": "P0 flows that need payments (skipped)",
           "file": "failures.spec.ts",
           "project": "chromium",
-          "status": "failed",
-          "durationMs": 24112,
-          "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed",
-          "poster": "posters/failures-spec-ts-p0-flows-that-are-still-incomplete-visitor-can-add-pous-0.png",
-          "video": "videos/failures-spec-ts-p0-flows-that-are-still-incomplete-visitor-can-add-pous-0.webm"
+          "status": "skipped",
+          "durationMs": 0
+        },
+        {
+          "id": "p0-flows-that-need-payments-skipped-donate-offers-paypal-or-a-payment-co-0",
+          "title": "donate offers PayPal or a payment control",
+          "suite": "P0 flows that need payments (skipped)",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "skipped",
+          "durationMs": 0
+        },
+        {
+          "id": "p0-flows-that-need-payments-skipped-visitor-can-add-poush-parbon-to-cart-0",
+          "title": "visitor can add Poush Parbon to cart",
+          "suite": "P0 flows that need payments (skipped)",
+          "file": "failures.spec.ts",
+          "project": "chromium",
+          "status": "skipped",
+          "durationMs": 0
+        }
+      ]
+    },
+    {
+      "id": "pages-registry",
+      "title": "Pages registry",
+      "items": [
+        {
+          "id": "pages-registry-loads-chromium-0",
+          "title": "loads /",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4880,
+          "poster": "posters/pages-registry-loads-chromium-0.png",
+          "video": "videos/pages-registry-loads-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-amendments-chromium-0",
+          "title": "loads /amendments",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3187,
+          "poster": "posters/pages-registry-loads-amendments-chromium-0.png",
+          "video": "videos/pages-registry-loads-amendments-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-bangla-school-chromium-0",
+          "title": "loads /bangla-school",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3071,
+          "poster": "posters/pages-registry-loads-bangla-school-chromium-0.png",
+          "video": "videos/pages-registry-loads-bangla-school-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-cart-chromium-0",
+          "title": "loads /cart",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4083,
+          "poster": "posters/pages-registry-loads-cart-chromium-0.png",
+          "video": "videos/pages-registry-loads-cart-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-committee-chromium-0",
+          "title": "loads /committee",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2395,
+          "poster": "posters/pages-registry-loads-committee-chromium-0.png",
+          "video": "videos/pages-registry-loads-committee-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-constitution-chromium-0",
+          "title": "loads /constitution",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2614,
+          "poster": "posters/pages-registry-loads-constitution-chromium-0.png",
+          "video": "videos/pages-registry-loads-constitution-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-contact-chromium-0",
+          "title": "loads /contact",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3026,
+          "poster": "posters/pages-registry-loads-contact-chromium-0.png",
+          "video": "videos/pages-registry-loads-contact-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-createaccount-chromium-0",
+          "title": "loads /createAccount",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5187,
+          "poster": "posters/pages-registry-loads-createaccount-chromium-0.png",
+          "video": "videos/pages-registry-loads-createaccount-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-cultural-program-policy-chromium-0",
+          "title": "loads /cultural-program-policy",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2735,
+          "poster": "posters/pages-registry-loads-cultural-program-policy-chromium-0.png",
+          "video": "videos/pages-registry-loads-cultural-program-policy-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-donate-chromium-0",
+          "title": "loads /donate",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3999,
+          "poster": "posters/pages-registry-loads-donate-chromium-0.png",
+          "video": "videos/pages-registry-loads-donate-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-chromium-0",
+          "title": "loads /events",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4715,
+          "poster": "posters/pages-registry-loads-events-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-faq-chromium-0",
+          "title": "loads /events-faq",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2887,
+          "poster": "posters/pages-registry-loads-events-faq-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-faq-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-poush-parbon-2027-chromium-0",
+          "title": "loads /events/poush-parbon-2027",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4546,
+          "poster": "posters/pages-registry-loads-events-poush-parbon-2027-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-poush-parbon-2027-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-poush-parbon-2027-register-chromium-0",
+          "title": "loads /events/poush-parbon-2027/register",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2391,
+          "poster": "posters/pages-registry-loads-events-poush-parbon-2027-register-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-poush-parbon-2027-register-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-saraswati-puja-2027-chromium-0",
+          "title": "loads /events/saraswati-puja-2027",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2265,
+          "poster": "posters/pages-registry-loads-events-saraswati-puja-2027-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-saraswati-puja-2027-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-events-year-end-2026-chromium-0",
+          "title": "loads /events/year-end-2026",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2853,
+          "poster": "posters/pages-registry-loads-events-year-end-2026-chromium-0.png",
+          "video": "videos/pages-registry-loads-events-year-end-2026-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-faq-chromium-0",
+          "title": "loads /faq",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2546,
+          "poster": "posters/pages-registry-loads-faq-chromium-0.png",
+          "video": "videos/pages-registry-loads-faq-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-forgot-chromium-0",
+          "title": "loads /forgot",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3334,
+          "poster": "posters/pages-registry-loads-forgot-chromium-0.png",
+          "video": "videos/pages-registry-loads-forgot-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-gallery-chromium-0",
+          "title": "loads /gallery",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2954,
+          "poster": "posters/pages-registry-loads-gallery-chromium-0.png",
+          "video": "videos/pages-registry-loads-gallery-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-login-chromium-0",
+          "title": "loads /login",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3663,
+          "poster": "posters/pages-registry-loads-login-chromium-0.png",
+          "video": "videos/pages-registry-loads-login-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-membership-chromium-0",
+          "title": "loads /membership",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2475,
+          "poster": "posters/pages-registry-loads-membership-chromium-0.png",
+          "video": "videos/pages-registry-loads-membership-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-membership-agreement-chromium-0",
+          "title": "loads /membership-agreement",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2322,
+          "poster": "posters/pages-registry-loads-membership-agreement-chromium-0.png",
+          "video": "videos/pages-registry-loads-membership-agreement-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-membership-benefits-chromium-0",
+          "title": "loads /membership-benefits",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2487,
+          "poster": "posters/pages-registry-loads-membership-benefits-chromium-0.png",
+          "video": "videos/pages-registry-loads-membership-benefits-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-membership-faq-chromium-0",
+          "title": "loads /membership-faq",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2266,
+          "poster": "posters/pages-registry-loads-membership-faq-chromium-0.png",
+          "video": "videos/pages-registry-loads-membership-faq-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-organization-chromium-0",
+          "title": "loads /organization",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3067,
+          "poster": "posters/pages-registry-loads-organization-chromium-0.png",
+          "video": "videos/pages-registry-loads-organization-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-privacy-chromium-0",
+          "title": "loads /privacy",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2557,
+          "poster": "posters/pages-registry-loads-privacy-chromium-0.png",
+          "video": "videos/pages-registry-loads-privacy-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-publications-chromium-0",
+          "title": "loads /publications",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2972,
+          "poster": "posters/pages-registry-loads-publications-chromium-0.png",
+          "video": "videos/pages-registry-loads-publications-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-shoppingarea-chromium-0",
+          "title": "loads /shoppingArea",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4031,
+          "poster": "posters/pages-registry-loads-shoppingarea-chromium-0.png",
+          "video": "videos/pages-registry-loads-shoppingarea-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-signup-chromium-0",
+          "title": "loads /signup",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 4672,
+          "poster": "posters/pages-registry-loads-signup-chromium-0.png",
+          "video": "videos/pages-registry-loads-signup-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-sponsors-chromium-0",
+          "title": "loads /sponsors",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3074,
+          "poster": "posters/pages-registry-loads-sponsors-chromium-0.png",
+          "video": "videos/pages-registry-loads-sponsors-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-uttoron-charter-chromium-0",
+          "title": "loads /uttoron-charter",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3213,
+          "poster": "posters/pages-registry-loads-uttoron-charter-chromium-0.png",
+          "video": "videos/pages-registry-loads-uttoron-charter-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-you-chromium-0",
+          "title": "loads /you",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3665,
+          "poster": "posters/pages-registry-loads-you-chromium-0.png",
+          "video": "videos/pages-registry-loads-you-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-you-event-calendar-chromium-0",
+          "title": "loads /you-event-calendar",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 3137,
+          "poster": "posters/pages-registry-loads-you-event-calendar-chromium-0.png",
+          "video": "videos/pages-registry-loads-you-event-calendar-chromium-0.webm"
+        },
+        {
+          "id": "pages-registry-loads-you-faq-chromium-0",
+          "title": "loads /you-faq",
+          "suite": "Pages registry",
+          "file": "pages-registry.spec.ts",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 2736,
+          "poster": "posters/pages-registry-loads-you-faq-chromium-0.png",
+          "video": "videos/pages-registry-loads-you-faq-chromium-0.webm"
         }
       ]
     },
@@ -432,70 +1323,70 @@
       "title": "Public smoke @new.uttoron.org",
       "items": [
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-contact-email-is-findable-chr-0",
+          "id": "public-smoke-new-uttoron-org-contact-email-is-findable-chromium-0",
           "title": "contact / email is findable",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 1948,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-contact-email-is-findable-chr-0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-contact-email-is-findable-chr-0.webm"
+          "durationMs": 3878,
+          "poster": "posters/public-smoke-new-uttoron-org-contact-email-is-findable-chromium-0.png",
+          "video": "videos/public-smoke-new-uttoron-org-contact-email-is-findable-chromium-0.webm"
         },
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-donate-page-loads-paypal-may--0",
+          "id": "public-smoke-new-uttoron-org-donate-page-loads-paypal-may-still-be-pendi-0",
           "title": "donate page loads (PayPal may still be pending)",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2116,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-donate-page-loads-paypal-may--0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-donate-page-loads-paypal-may--0.webm"
+          "durationMs": 3607,
+          "poster": "posters/public-smoke-new-uttoron-org-donate-page-loads-paypal-may-still-be-pendi-0.png",
+          "video": "videos/public-smoke-new-uttoron-org-donate-page-loads-paypal-may-still-be-pendi-0.webm"
         },
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-events-calendar-lists-upcomin-0",
+          "id": "public-smoke-new-uttoron-org-events-calendar-lists-upcoming-programmes-c-0",
           "title": "events calendar lists upcoming programmes",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 1762,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-events-calendar-lists-upcomin-0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-events-calendar-lists-upcomin-0.webm"
+          "durationMs": 2641,
+          "poster": "posters/public-smoke-new-uttoron-org-events-calendar-lists-upcoming-programmes-c-0.png",
+          "video": "videos/public-smoke-new-uttoron-org-events-calendar-lists-upcoming-programmes-c-0.webm"
         },
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-home-shows-brand-next-event-a-0",
+          "id": "public-smoke-new-uttoron-org-home-shows-brand-next-event-and-membership--0",
           "title": "home shows brand, next event, and membership prices",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2054,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-home-shows-brand-next-event-a-0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-home-shows-brand-next-event-a-0.webm"
+          "durationMs": 2765,
+          "poster": "posters/public-smoke-new-uttoron-org-home-shows-brand-next-event-and-membership--0.png",
+          "video": "videos/public-smoke-new-uttoron-org-home-shows-brand-next-event-and-membership--0.webm"
         },
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-membership-page-lists-2027-du-0",
+          "id": "public-smoke-new-uttoron-org-membership-page-lists-2027-dues-chromium-0",
           "title": "membership page lists 2027 dues",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2111,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-membership-page-lists-2027-du-0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-membership-page-lists-2027-du-0.webm"
+          "durationMs": 2493,
+          "poster": "posters/public-smoke-new-uttoron-org-membership-page-lists-2027-dues-chromium-0.png",
+          "video": "videos/public-smoke-new-uttoron-org-membership-page-lists-2027-dues-chromium-0.webm"
         },
         {
-          "id": "smoke-spec-ts-public-smoke-new-uttoron-org-you-landing-page-loads-chromi-0",
+          "id": "public-smoke-new-uttoron-org-you-landing-page-loads-chromium-0",
           "title": "YOU landing page loads",
           "suite": "Public smoke @new.uttoron.org",
           "file": "smoke.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2249,
-          "poster": "posters/smoke-spec-ts-public-smoke-new-uttoron-org-you-landing-page-loads-chromi-0.png",
-          "video": "videos/smoke-spec-ts-public-smoke-new-uttoron-org-you-landing-page-loads-chromi-0.webm"
+          "durationMs": 3782,
+          "poster": "posters/public-smoke-new-uttoron-org-you-landing-page-loads-chromium-0.png",
+          "video": "videos/public-smoke-new-uttoron-org-you-landing-page-loads-chromium-0.webm"
         }
       ]
     },
@@ -504,48 +1395,48 @@
       "title": "Site chrome and navigation",
       "items": [
         {
-          "id": "user-scenarios-spec-ts-site-chrome-and-navigation-2027-membership-banner-0",
+          "id": "site-chrome-and-navigation-2027-membership-banner-is-visible-on-home-chr-0",
           "title": "2027 membership banner is visible on home",
           "suite": "Site chrome and navigation",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2177,
-          "poster": "posters/user-scenarios-spec-ts-site-chrome-and-navigation-2027-membership-banner-0.png",
-          "video": "videos/user-scenarios-spec-ts-site-chrome-and-navigation-2027-membership-banner-0.webm"
+          "durationMs": 5271,
+          "poster": "posters/site-chrome-and-navigation-2027-membership-banner-is-visible-on-home-chr-0.png",
+          "video": "videos/site-chrome-and-navigation-2027-membership-banner-is-visible-on-home-chr-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-site-chrome-and-navigation-footer-links-reach-spo-0",
+          "id": "site-chrome-and-navigation-footer-links-reach-sponsors-contact-privacy-c-0",
           "title": "footer links reach Sponsors, Contact, Privacy, Committee",
           "suite": "Site chrome and navigation",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 5003,
-          "poster": "posters/user-scenarios-spec-ts-site-chrome-and-navigation-footer-links-reach-spo-0.png",
-          "video": "videos/user-scenarios-spec-ts-site-chrome-and-navigation-footer-links-reach-spo-0.webm"
+          "durationMs": 6978,
+          "poster": "posters/site-chrome-and-navigation-footer-links-reach-sponsors-contact-privacy-c-0.png",
+          "video": "videos/site-chrome-and-navigation-footer-links-reach-sponsors-contact-privacy-c-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-site-chrome-and-navigation-header-offers-login-re-0",
+          "id": "site-chrome-and-navigation-header-offers-login-register-membership-event-0",
           "title": "header offers Login, Register, Membership, Events, YOU, Gallery",
           "suite": "Site chrome and navigation",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2219,
-          "poster": "posters/user-scenarios-spec-ts-site-chrome-and-navigation-header-offers-login-re-0.png",
-          "video": "videos/user-scenarios-spec-ts-site-chrome-and-navigation-header-offers-login-re-0.webm"
+          "durationMs": 3919,
+          "poster": "posters/site-chrome-and-navigation-header-offers-login-register-membership-event-0.png",
+          "video": "videos/site-chrome-and-navigation-header-offers-login-register-membership-event-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-site-chrome-and-navigation-register-nav-goes-to-c-0",
+          "id": "site-chrome-and-navigation-register-nav-goes-to-create-account-chromium-0",
           "title": "Register nav goes to create-account",
           "suite": "Site chrome and navigation",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4841,
-          "poster": "posters/user-scenarios-spec-ts-site-chrome-and-navigation-register-nav-goes-to-c-0.png",
-          "video": "videos/user-scenarios-spec-ts-site-chrome-and-navigation-register-nav-goes-to-c-0.webm"
+          "durationMs": 7704,
+          "poster": "posters/site-chrome-and-navigation-register-nav-goes-to-create-account-chromium-0.png",
+          "video": "videos/site-chrome-and-navigation-register-nav-goes-to-create-account-chromium-0.webm"
         }
       ]
     },
@@ -554,103 +1445,103 @@
       "title": "YOU, FAQ, gallery, org pages",
       "items": [
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-committee-page-lists-20-0",
+          "id": "you-faq-gallery-org-pages-committee-page-lists-2026-office-bearers-chrom-0",
           "title": "committee page lists 2026 office bearers",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2467,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-committee-page-lists-20-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-committee-page-lists-20-0.webm"
+          "durationMs": 3330,
+          "poster": "posters/you-faq-gallery-org-pages-committee-page-lists-2026-office-bearers-chrom-0.png",
+          "video": "videos/you-faq-gallery-org-pages-committee-page-lists-2026-office-bearers-chrom-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-constitution-sheet-page-0",
+          "id": "you-faq-gallery-org-pages-constitution-sheet-page-loads-chromium-0",
           "title": "constitution sheet page loads",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 1516,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-constitution-sheet-page-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-constitution-sheet-page-0.webm"
+          "durationMs": 1523,
+          "poster": "posters/you-faq-gallery-org-pages-constitution-sheet-page-loads-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-constitution-sheet-page-loads-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-contact-page-offers-a-m-0",
+          "id": "you-faq-gallery-org-pages-contact-page-offers-a-message-form-chromium-0",
           "title": "contact page offers a message form",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3418,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-contact-page-offers-a-m-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-contact-page-offers-a-m-0.webm"
+          "durationMs": 2098,
+          "poster": "posters/you-faq-gallery-org-pages-contact-page-offers-a-message-form-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-contact-page-offers-a-message-form-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-donate-page-mentions-ta-0",
+          "id": "you-faq-gallery-org-pages-donate-page-mentions-tax-deductible-support-ch-0",
           "title": "donate page mentions tax-deductible support",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2401,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-donate-page-mentions-ta-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-donate-page-mentions-ta-0.webm"
+          "durationMs": 1838,
+          "poster": "posters/you-faq-gallery-org-pages-donate-page-mentions-tax-deductible-support-ch-0.png",
+          "video": "videos/you-faq-gallery-org-pages-donate-page-mentions-tax-deductible-support-ch-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-faq-lists-topic-groups--0",
+          "id": "you-faq-gallery-org-pages-faq-lists-topic-groups-and-search-box-chromium-0",
           "title": "FAQ lists topic groups and search box",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 4297,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-faq-lists-topic-groups--0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-faq-lists-topic-groups--0.webm"
+          "durationMs": 5226,
+          "poster": "posters/you-faq-gallery-org-pages-faq-lists-topic-groups-and-search-box-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-faq-lists-topic-groups-and-search-box-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-gallery-lists-year-albu-0",
+          "id": "you-faq-gallery-org-pages-gallery-lists-year-albums-chromium-0",
           "title": "gallery lists year albums",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2891,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-gallery-lists-year-albu-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-gallery-lists-year-albu-0.webm"
+          "durationMs": 4757,
+          "poster": "posters/you-faq-gallery-org-pages-gallery-lists-year-albums-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-gallery-lists-year-albums-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-privacy-policy-explains-0",
+          "id": "you-faq-gallery-org-pages-privacy-policy-explains-data-use-chromium-0",
           "title": "privacy policy explains data use",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2527,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-privacy-policy-explains-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-privacy-policy-explains-0.webm"
+          "durationMs": 1965,
+          "poster": "posters/you-faq-gallery-org-pages-privacy-policy-explains-data-use-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-privacy-policy-explains-data-use-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-sponsors-page-invites-s-0",
+          "id": "you-faq-gallery-org-pages-sponsors-page-invites-sponsorship-chromium-0",
           "title": "sponsors page invites sponsorship",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 2116,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-sponsors-page-invites-s-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-sponsors-page-invites-s-0.webm"
+          "durationMs": 2740,
+          "poster": "posters/you-faq-gallery-org-pages-sponsors-page-invites-sponsorship-chromium-0.png",
+          "video": "videos/you-faq-gallery-org-pages-sponsors-page-invites-sponsorship-chromium-0.webm"
         },
         {
-          "id": "user-scenarios-spec-ts-you-faq-gallery-org-pages-you-page-shows-youth-pr-0",
+          "id": "you-faq-gallery-org-pages-you-page-shows-youth-programme-sections-chromi-0",
           "title": "YOU page shows youth programme sections",
           "suite": "YOU, FAQ, gallery, org pages",
           "file": "user-scenarios.spec.ts",
           "project": "chromium",
           "status": "passed",
-          "durationMs": 3421,
-          "poster": "posters/user-scenarios-spec-ts-you-faq-gallery-org-pages-you-page-shows-youth-pr-0.png",
-          "video": "videos/user-scenarios-spec-ts-you-faq-gallery-org-pages-you-page-shows-youth-pr-0.webm"
+          "durationMs": 2293,
+          "poster": "posters/you-faq-gallery-org-pages-you-page-shows-youth-programme-sections-chromi-0.png",
+          "video": "videos/you-faq-gallery-org-pages-you-page-shows-youth-programme-sections-chromi-0.webm"
         }
       ]
     }
